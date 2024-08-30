@@ -1,0 +1,9 @@
+It includes event listeners to handle user input and simulate sending messages in a chatbox.
+Messages are displayed in the chatbox with different styles based on the sender (user or bot).
+Loading messages can be removed from the chatbox.
+There is a functionality to clear all messages in the chatbox.
+A dark mode toggle button is available to switch between dark and light modes.
+User input is processed to fetch information from Wikipedia for general queries.
+Specific commands like jokes, definitions, brief explanations, weather information, word synonyms, word forms, text enhancements, and random facts are handled.
+The code makes use of asynchronous functions to fetch data from external APIs and handle user commands effectively.
+This code snippet demonstrates a basic chat interface implementation with additional features for handling various user interactions and providing informative responses.*** 
